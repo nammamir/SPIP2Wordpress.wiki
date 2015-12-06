@@ -1,6 +1,4 @@
-<p style="color:#444; direction:rtl;">Foo
-Bar</p>
-<--rtl-- Foo
-Bar
-Welcome to the SPIP2Wordpress wiki!
-تست فارسی
+.class { direction: ltr; }
+تست
+
+این متن sdfkljwlke است
