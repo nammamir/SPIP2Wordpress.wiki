@@ -1,3 +1,5 @@
+<p style="color:#444; direction:rtl;">Foo
+Bar</p>
 <--rtl-- Foo
 Bar
 Welcome to the SPIP2Wordpress wiki!
